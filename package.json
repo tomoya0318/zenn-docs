@@ -1,0 +1,14 @@
+{
+  "name": "zenn-docs",
+  "version": "1.0.0",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tomoya0318/zenn-docs.git"
+  },
+  "author": "tomoya0318",
+  "license": "ISC",
+  "dependencies": {
+    "zenn-cli": "^0.2.1"
+  }
+}
